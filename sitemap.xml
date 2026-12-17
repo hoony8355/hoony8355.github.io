@@ -1,66 +1,123 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset
-  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-  xmlns:xhtml="http://www.w3.org/1999/xhtml">
-
-  <!-- 기사 퍼즐 게임 메인 -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://hoony8355.github.io/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1</priority>
+  </url>
+  <url>
+    <loc>https://hoony8355.github.io/linkinimage/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hoony8355.github.io/linkinimage/cut/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hoony8355.github.io/naver_conv/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hoony8355.github.io/sheetslack_alarm/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hoony8355.github.io/marketing-corr-forum/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hoony8355.github.io/mkttrainning/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hoony8355.github.io/freebacklink/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://hoony8355.github.io/knight-tour-ko/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
-
-  <!-- 기사 퍼즐 커스텀 빌더 -->
+  <url>
+    <loc>https://hoony8355.github.io/sudokudo/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hoony8355.github.io/jummechu/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hoony8355.github.io/mz-quiz/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hoony8355.github.io/hipcal/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hoony8355.github.io/shakit/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hoony8355.github.io/Level-up-everyone-except-me/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <url>
     <loc>https://hoony8355.github.io/knight-tour-ko/builder</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
-
-  <!-- 기사 퍼즐 게시판 -->
   <url>
     <loc>https://hoony8355.github.io/knight-tour-ko/board</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
-
-  <!-- 기사 퍼즐 다국어 버전 -->
   <url>
     <loc>https://hoony8355.github.io/knight-tour-ko/en/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://hoony8355.github.io/knight-tour-ko/en/" />
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://hoony8355.github.io/knight-tour-ko/ja/</loc>
-    <xhtml:link rel="alternate" hreflang="ja" href="https://hoony8355.github.io/knight-tour-ko/ja/" />
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://hoony8355.github.io/knight-tour-ko/es/</loc>
-    <xhtml:link rel="alternate" hreflang="es" href="https://hoony8355.github.io/knight-tour-ko/es/" />
-  </url>
-  <url>
-    <loc>https://hoony8355.github.io/knight-tour-ko/zh-CN/</loc>
-    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hoony8355.github.io/knight-tour-ko/zh-CN/" />
-  </url>
-
-  <!-- 링킨 이미지 생성기 -->
-  <url>
-    <loc>https://hoony8355.github.io/linkinimage/</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- 링킨 이미지 cut 버전 -->
-  <url>
-    <loc>https://hoony8355.github.io/linkinimage/cut</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- 점심메뉴 추천 프로젝트 -->
-  <url>
-    <loc>https://hoony8355.github.io/jummechu/</loc>
-    <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
-
 </urlset>
