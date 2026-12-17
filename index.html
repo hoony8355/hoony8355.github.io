@@ -2,109 +2,225 @@
 <html lang="ko">
 <head>
   <meta name="google-site-verification" content="RNqJmCaI831T3albJcCH4w0RE5zu2LOvZsY6tXM65Cc" />
+  <meta name="naver-site-verification" content="a4f0c6db7970cfb8b26027fba9aca4375471cb77" />
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>hoony8355 | 사이드 프로젝트 모음</title>
-  <meta name="naver-site-verification" content="a4f0c6db7970cfb8b26027fba9aca4375471cb77" />
+  <meta name="description" content="마케터가 직접 만든 사이드 프로젝트 모음. 링킨 이미지, AI 광고 분석, 기사의 여행 등 마케팅 도구·AI 서비스·게임 24개를 소개합니다.">
+  <link rel="canonical" href="https://hoony8355.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="hoony8355 | 사이드 프로젝트 모음">
+  <meta property="og:description" content="마케터가 직접 만든 마케팅 도구, AI 서비스, 게임 프로젝트 모음">
+  <meta property="og:url" content="https://hoony8355.github.io/">
   <style>
-    body {
-      font-family: 'Pretendard', sans-serif;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: flex-start;
-      min-height: 100vh;
-      margin: 0;
-      padding: 2rem 1rem;
-      background-color: #f5f5f5;
-      color: #333;
+    :root { --bg:#f5f6f8; --card:#fff; --text:#1f2937; --muted:#6b7280; --primary:#007acc; --primary-dark:#005f99; --border:#e5e7eb; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0f1115; --card:#181b22; --text:#e5e7eb; --muted:#9ca3af; --border:#2a2f3a; }
     }
-
-    h1 {
-      font-size: 2rem;
-      margin-bottom: 0.5rem;
-      text-align: center;
-    }
-
-    p {
-      font-size: 1.1rem;
-      margin-bottom: 1.5rem;
-      color: #666;
-      text-align: center;
-      max-width: 600px;
-    }
-
-    .project {
-      margin: 2.5rem 0;
-      text-align: center;
-    }
-
-    .button {
-      display: inline-block;
-      padding: 10px 20px;
-      font-size: 1rem;
-      font-weight: bold;
-      color: white;
-      background-color: #007acc;
-      border: none;
-      border-radius: 8px;
-      text-decoration: none;
-      transition: background-color 0.3s;
-    }
-
-    .button:hover {
-      background-color: #005f99;
-    }
-
-    footer {
-      margin-top: 60px;
-      font-size: 0.9rem;
-      color: #aaa;
-    }
+    * { box-sizing: border-box; }
+    body { font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; margin:0; padding:2.5rem 1rem 3rem; background:var(--bg); color:var(--text); line-height:1.5; }
+    .wrap { max-width:1080px; margin:0 auto; }
+    header { text-align:center; margin-bottom:2rem; }
+    h1 { font-size:2rem; margin:0 0 .5rem; }
+    header p { color:var(--muted); font-size:1.05rem; margin:0; }
+    .links { margin-top:1rem; display:flex; gap:.5rem; justify-content:center; flex-wrap:wrap; }
+    .links a { color:var(--primary); text-decoration:none; font-size:.95rem; border:1px solid var(--border); background:var(--card); padding:.35rem .8rem; border-radius:999px; }
+    .links a:hover { border-color:var(--primary); }
+    .category { margin:2.5rem 0; }
+    .category h2 { font-size:1.35rem; margin:0 0 1rem; }
+    .count { font-size:.8rem; color:var(--muted); font-weight:normal; margin-left:.3rem; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:1rem; }
+    .card { display:flex; flex-direction:column; background:var(--card); border:1px solid var(--border); border-radius:12px; padding:1.1rem; color:inherit; text-decoration:none; transition:transform .15s, box-shadow .15s, border-color .15s; }
+    .card:hover { transform:translateY(-3px); box-shadow:0 8px 20px rgba(0,0,0,.08); border-color:var(--primary); }
+    .card-top { display:flex; justify-content:space-between; align-items:center; margin-bottom:.6rem; }
+    .icon { font-size:1.6rem; }
+    .tag { font-size:.72rem; color:var(--primary); background:rgba(0,122,204,.1); padding:.15rem .55rem; border-radius:999px; }
+    .card h3 { font-size:1.05rem; margin:0 0 .4rem; }
+    .card p { font-size:.9rem; color:var(--muted); margin:0 0 .9rem; flex:1; }
+    .go { font-size:.9rem; font-weight:bold; color:var(--primary); }
+    .card:hover .go { color:var(--primary-dark); }
+    footer { margin-top:3rem; text-align:center; font-size:.9rem; color:var(--muted); }
+    footer a { color:inherit; }
   </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8240152082486968"
     crossorigin="anonymous"></script>
 </head>
 <body>
-  <h1>👋 hoony8355의 사이드 프로젝트</h1>
-  <p>마케터이지만 개발 공부를 하고 있습니다.<br>하나씩 직접 만들어본 결과물들을 소개합니다.</p>
+<div class="wrap">
+  <header>
+    <h1>👋 hoony8355의 사이드 프로젝트</h1>
+    <p>마케터이지만 개발 공부를 하고 있습니다.<br>하나씩 직접 만들어본 결과물들을 소개합니다.</p>
+    <nav class="links">
+      <a href="#marketing">마케팅 · 광고 도구</a>
+      <a href="#ai">AI · 데이터 서비스</a>
+      <a href="#fun">게임 · 재미</a>
+      <a href="https://github.com/hoony8355" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </header>
 
-  <div class="project">
-    <h2>🔗 링킨 이미지</h2>
-    <p>정적인 포스터 이미지 위에 원하는 위치에 링크를 삽입할 수 있는 HTML 코드 생성기입니다.</p>
-    <a class="button" href="https://hoony8355.github.io/linkinimage/" target="_blank" rel="noopener noreferrer">링킨이미지 사용하기 →</a>
-  </div>
+  <section class="category" id="marketing">
+    <h2>📣 마케팅 · 광고 도구 <span class="count">12</span></h2>
+    <div class="grid">
+      <a class="card" href="https://hoony8355.github.io/linkinimage/" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">🔗</span><span class="tag">HTML</span></div>
+        <h3>링킨 이미지</h3>
+        <p>포스터 이미지 위에 원하는 영역을 지정해 링크를 넣고, HTML 코드로 바로 복사할 수 있는 생성기입니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://hoony8355.github.io/linkinimage/cut/" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">✂️</span><span class="tag">HTML</span></div>
+        <h3>링킨 이미지 CUT</h3>
+        <p>긴 포스터를 여러 장으로 자르고 조각마다 링크를 삽입합니다. 뉴스레터·이메일 마케팅에 유용합니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://adaian.vercel.app" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">🤖</span><span class="tag">AI · React</span></div>
+        <h3>AdAiAn 광고 데이터 분석</h3>
+        <p>네이버 검색광고, GFA, 메타 광고 데이터를 AI가 요약하고 인사이트와 실행 가이드를 제안합니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://rege-lac.vercel.app" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">📝</span><span class="tag">AI · React</span></div>
+        <h3>AI 광고 리포트 생성기</h3>
+        <p>광고 성과 데이터를 넣으면 AI가 보고서 형태로 정리해 줍니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://hoony8355.github.io/naver_conv/" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">🛠️</span><span class="tag">HTML</span></div>
+        <h3>네이버 광고 전환 보정 도구</h3>
+        <p>네이버 광고 전환 데이터를 보정해서 볼 수 있는 실무용 도구입니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://hoony8355.github.io/sheetslack_alarm/" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">🔔</span><span class="tag">Apps Script</span></div>
+        <h3>스프레드시트 슬랙 알람</h3>
+        <p>Google Sheets의 특정 열이 수정되면 코딩 없이 슬랙으로 알림을 받도록 설정합니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://trackingbolt.vercel.app" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">⚡</span><span class="tag">교육</span></div>
+        <h3>TrackingBolt</h3>
+        <p>GA4, GTM, Meta Pixel을 직접 코딩하며 배우는 실전 학습 플랫폼입니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://hoony8355.github.io/marketing-corr-forum/" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">📊</span><span class="tag">커뮤니티</span></div>
+        <h3>마케팅 인사이트 게시판</h3>
+        <p>마케터와 스마트스토어 운영자를 위한 상관관계 분석 사례 공유 커뮤니티입니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://hoony8355.github.io/mkttrainning/" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">🎯</span><span class="tag">퀴즈</span></div>
+        <h3>마케팅 상관관계 연습문제</h3>
+        <p>클릭률, 전환율, 광고비 간 상관관계를 퀴즈로 풀어보는 연습 도구입니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://wordcloud-five.vercel.app" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">🕸️</span><span class="tag">시각화</span></div>
+        <h3>연관 키워드 그래프</h3>
+        <p>키워드를 입력하면 국내 데이터 기준으로 연관 키워드를 네트워크 그래프로 시각화합니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://hoony8355.github.io/freebacklink/" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">🔎</span><span class="tag">SEO</span></div>
+        <h3>무료 백링크 모음</h3>
+        <p>무료 백링크 사이트를 한곳에 모으고 도메인 정보를 분석하는 SEO 도구 모음입니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://marketer-lunch.vercel.app" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">🍱</span><span class="tag">카드뉴스</span></div>
+        <h3>마케터의 점심</h3>
+        <p>네이버 공지 카드뉴스 형태로 만든 마케터용 콘텐츠 프로젝트입니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+    </div>
+  </section>
 
-  <div class="project">
-    <h2>✂️ 링킨 이미지 CUT</h2>
-    <p>긴 포스터를 여러 장의 이미지로 자른 뒤 각각에 링크를 삽입할 수 있도록 자동 코드까지 생성해주는 툴입니다.<br>뉴스레터나 이메일 마케팅에 유용합니다.</p>
-    <a class="button" href="https://hoony8355.github.io/linkinimage/cut/" target="_blank" rel="noopener noreferrer">CUT 사용하러 가기 →</a>
-  </div>
+  <section class="category" id="ai">
+    <h2>🧠 AI · 데이터 서비스 <span class="count">5</span></h2>
+    <div class="grid">
+      <a class="card" href="https://financebot-omega.vercel.app/" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">📰</span><span class="tag">AI · 금융</span></div>
+        <h3>FinanceAI Pro (자동 아티클 생성)</h3>
+        <p>API로 주식 데이터를 가져와 AI가 분석 아티클을 자동으로 작성하는 프로젝트입니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://scriptmaker-nine.vercel.app" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">🎤</span><span class="tag">AI</span></div>
+        <h3>AI 발표 스크립트 생성기</h3>
+        <p>발표 주제와 내용을 넣으면 AI가 발표 스크립트를 만들어 줍니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://bizsupport.vercel.app" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">🏢</span><span class="tag">서비스</span></div>
+        <h3>BizSupport Finder</h3>
+        <p>기업 지원사업을 찾아보는 검색 서비스입니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://cpb-five.vercel.app" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">📈</span><span class="tag">블로그</span></div>
+        <h3>Trend Spotter</h3>
+        <p>최신 트렌드와 상품 추천 정보를 모아 보여주는 블로그입니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://aiwork-olive.vercel.app" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">🕘</span><span class="tag">교육</span></div>
+        <h3>AI로 야근 없애기</h3>
+        <p>비영리·공공기관 실무자를 위한 AI 프롬프트 실무 교육 과정 소개 페이지입니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+    </div>
+  </section>
 
-  <div class="project">
-    <h2>📊 마케팅 인사이트 게시판</h2>
-    <p>마케터를 위한 상관관계 분석 공유 커뮤니티입니다. 실전 데이터를 통해 함께 인사이트를 나눠보세요.</p>
-    <a class="button" href="https://hoony8355.github.io/marketing-corr-forum/" target="_blank" rel="noopener noreferrer">게시판 가기 →</a>
-  </div>
+  <section class="category" id="fun">
+    <h2>🎮 게임 · 재미 <span class="count">7</span></h2>
+    <div class="grid">
+      <a class="card" href="https://hoony8355.github.io/knight-tour-ko/" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">🧩</span><span class="tag">퍼즐</span></div>
+        <h3>기사의 여행</h3>
+        <p>넷플릭스 데블스 플랜 시즌2에 나온 체스 퍼즐을 직접 풀어보는 게임입니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://hoony8355.github.io/sudokudo/" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">🟦</span><span class="tag">게임</span></div>
+        <h3>스도쿠 점령전</h3>
+        <p>상대와 함께 스도쿠 칸을 점령해 나가는 실시간 대전 게임입니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://hoony8355.github.io/jummechu/" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">🍽️</span><span class="tag">AI</span></div>
+        <h3>점메추</h3>
+        <p>오늘 점심 뭐 먹지? AI가 점심 메뉴를 추천해 줍니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://hoony8355.github.io/mz-quiz/" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">💬</span><span class="tag">퀴즈</span></div>
+        <h3>MZ퀴즈</h3>
+        <p>매일 업데이트되는 신조어 퀴즈로 MZ 감성을 테스트해 보세요.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://hoony8355.github.io/hipcal/" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">🎵</span><span class="tag">캘린더</span></div>
+        <h3>한국힙합 발매 달력</h3>
+        <p>한국 힙합 앨범 발매 일정을 달력과 리스트로 확인합니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://hoony8355.github.io/shakit/" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">🎀</span><span class="tag">웹앱</span></div>
+        <h3>shakit</h3>
+        <p>링크, 이미지, 스티커로 나만의 다꾸 페이지를 만들고 공유하는 플랫폼입니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+      <a class="card" href="https://hoony8355.github.io/Level-up-everyone-except-me/" target="_blank" rel="noopener noreferrer">
+        <div class="card-top"><span class="icon">⚔️</span><span class="tag">게임</span></div>
+        <h3>나 빼고 다 레벨업</h3>
+        <p>길드를 운영하며 하루를 보내는 시뮬레이션 게임입니다.</p>
+        <span class="go">열기 →</span>
+      </a>
+    </div>
+  </section>
 
-  <div class="project">
-    <h2>📰 자동 아티클 생성</h2>
-    <p>API를 통해 주식 데이터를 추출하고, 인공지능으로 아티클을 자동 작성하는 프로젝트입니다.</p>
-    <a class="button" href="https://financebot-omega.vercel.app/" target="_blank" rel="noopener noreferrer">사이트 방문하기 →</a>
-  </div>
-
-  <div class="project">
-    <h2>🤖 인공지능 광고 데이터 분석</h2>
-    <p>광고 성과 데이터를 기반으로 인공지능이 요약/인사이트/액션을 제안하는 분석 프로젝트입니다.</p>
-    <a class="button" href="https://www.adaian.net/" target="_blank" rel="noopener noreferrer">분석툴 가기 →</a>
-  </div>
-
-  <div class="project">
-    <h2>🧩 기사의 여행</h2>
-    <p>넷플릭스 '데블스 플랜 시즌2'에 등장한 퍼즐을 기반으로 만든 체스 퍼즐 게임입니다.</p>
-    <a class="button" href="https://hoony8355.github.io/knight-tour-ko/" target="_blank" rel="noopener noreferrer">체험하러 가기 →</a>
-  </div>
-
-  <footer>© 2025 hoony8355</footer>
+  <footer>© 2025-2026 <a href="https://github.com/hoony8355" target="_blank" rel="noopener noreferrer">hoony8355</a> · 최종 업데이트 2026.12.17</footer>
+</div>
 </body>
 </html>
